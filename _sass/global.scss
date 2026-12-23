@@ -48,6 +48,7 @@ body {
 }
 
 body {
+  text-transform: lowercase;
   font-family: "IBM Plex Mono", ui-monospace, "SF Mono", Menlo, Consolas, monospace;
   font-size: 13px;
   line-height: 1.7;
@@ -155,6 +156,17 @@ img {
   height: auto;
 }
 
+// Preserve case-sensitive text, including visible short URLs in embedded posts.
+code,
+pre,
+kbd,
+samp,
+var,
+a[href^="https://t.co/"],
+.preserve-case {
+  text-transform: none;
+}
+
 // code
 
 code,
@@ -227,7 +239,6 @@ th {
   text-decoration: none;
   color: var(--text-primary);
   letter-spacing: 0;
-  text-transform: lowercase;
 
   &:hover {
     color: var(--text-secondary);
@@ -254,7 +265,6 @@ th {
     font-size: 13px;
     color: var(--text-secondary);
     text-decoration: none;
-    text-transform: lowercase;
 
     &:hover {
       color: var(--text-primary);
@@ -271,7 +281,6 @@ th {
   font-size: 11px;
   font-weight: 500;
   letter-spacing: 1.5px;
-  text-transform: uppercase;
   color: var(--text-secondary);
   margin: 0 0 1rem;
 }
@@ -469,7 +478,6 @@ th {
     font-size: 11px;
     font-weight: 500;
     letter-spacing: 1.5px;
-    text-transform: uppercase;
     color: var(--text-secondary);
     margin: 0 0 1rem;
   }
@@ -519,7 +527,6 @@ th {
     margin-top: 2rem;
     font-size: 11px;
     letter-spacing: 1px;
-    text-transform: uppercase;
 
     .svg-icon {
       display: none;
